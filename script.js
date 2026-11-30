@@ -335,9 +335,10 @@ document.addEventListener('DOMContentLoaded', () => {
       pipeline: '1. Character concept design and model sheets. 2. Narrative arcs, witty dialogues, and pacing crafted with Claude & ChatGPT. 3. Motion synthesis using Flow and Seedance. 4. Voice cloning, kinetic subtitle styling, and episodic delivery.'
     },
     'perfume': {
-      title: 'PERFUME â€” Luxury Product Visualization',
+      title: 'PERFUME — Luxury Product Visualization',
       category: 'LUXURY PRODUCT AD',
       image: 'assets/projects/perfume.svg',
+      video: 'assets/projects/perfume.mp4',
       tools: 'OminiFlash, Kling, Lightroom, Canva',
       role: 'AI Product Specialist, Cinematic Editor',
       impact: 'High-Conversion Creative',

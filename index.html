@@ -892,12 +892,20 @@
 
         <!-- PROJECT 4: PERFUME -->
         <div class="project-card group" data-category="commercial" onclick="openProjectModal('perfume')">
-          <div class="project-thumb">
-            <img src="assets/projects/perfume.svg" alt="Luxury Perfume Commercial Spot">
-            <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider">
+          <div class="project-thumb relative overflow-hidden bg-black aspect-[16/10]">
+            <video 
+              src="assets/projects/perfume.mp4" 
+              poster="assets/projects/perfume.svg" 
+              class="w-full h-full object-cover block"
+              autoplay 
+              loop 
+              muted 
+              playsinline
+            ></video>
+            <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider z-10">
               LUXURY PRODUCT AD
             </div>
-            <div class="absolute bottom-4 right-4 bg-[#445133] text-white px-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+            <div class="absolute bottom-4 right-4 bg-[#445133] text-white px-3.5 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 opacity-90 group-hover:opacity-100 transition-opacity shadow-lg z-10">
               <span>View Case Study</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </div>
