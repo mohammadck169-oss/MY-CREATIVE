@@ -344,6 +344,28 @@ document.addEventListener('DOMContentLoaded', () => {
       impact: 'High-Conversion Creative',
       desc: 'A high-end fragrance commercial spot designed for luxury aesthetics. Simulates photorealistic mist, liquid refraction, ambient golden lighting, and elegant slow-motion flacon rotation that communicates luxury without expensive physical film shoots.',
       pipeline: '1. High-fidelity glass and liquid lighting prompts. 2. Slow-motion cinematic pan in Kling AI. 3. Color enhancement, golden tone curves, and grain polish in Lightroom. 4. Elegant typography overlay and sound design.'
+    },
+    'project-5': {
+      title: 'Maison Silly — AI Video Production',
+      category: 'AI VIDEO REEL',
+      image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' fill='%230B0E09'/%3E%3Ctext x='50%25' y='50%25' fill='%23A2B887' font-family='sans-serif' font-size='28' font-weight='bold' text-anchor='middle' dominant-baseline='middle'%3EMAISON SILLY%3C/text%3E%3C/svg%3E",
+      video: 'assets/projects/maison-silly.mp4',
+      tools: 'Kling, CapCut, AI Visuals',
+      role: 'AI Content Creator, Video Editor',
+      impact: 'Featured Work',
+      desc: 'Generative AI visual production crafted for high viewer retention, cinematic camera motion, and engaging short-form storytelling.',
+      pipeline: '1. Concept & prompt engineering. 2. AI video generation and motion control. 3. Editing, pacing, and sound design in CapCut.'
+    },
+    'project-6': {
+      title: "Khan's Kitchen — Commercial & Brand Reel",
+      category: 'COMMERCIAL & REELS',
+      image: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' fill='%230B0E09'/%3E%3Ctext x='50%25' y='50%25' fill='%23A2B887' font-family='sans-serif' font-size='28' font-weight='bold' text-anchor='middle' dominant-baseline='middle'%3EKHAN'S KITCHEN%3C/text%3E%3C/svg%3E",
+      video: 'assets/projects/khans-kitchen.mp4',
+      tools: 'CapCut, Lightroom, AI',
+      role: 'Commercial Editor, Visual Director',
+      impact: 'Featured Work',
+      desc: 'Commercial & brand reel featuring dynamic pacing, crisp color grading, and scroll-stopping visual hooks tailored for social media.',
+      pipeline: '1. Brand hook & storyboard planning. 2. Visual generation and commercial cuts. 3. Color grading and audio mastering.'
     }
   };
 
