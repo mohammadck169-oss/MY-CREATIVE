@@ -765,13 +765,14 @@
         <div class="project-card group" data-category="ai-video" onclick="openProjectModal('tom-jerry')">
           <div class="project-thumb relative overflow-hidden bg-black aspect-[16/10]">
             <video 
-              src="assets/projects/tom.mp4" 
-              poster="assets/projects/tom-jerry.svg" 
+              src="assets/projects/tom.mp4#t=0.001" 
               class="w-full h-full object-cover block"
               autoplay 
               loop 
               muted 
               playsinline
+              webkit-playsinline
+              preload="auto"
             ></video>
             <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider flex items-center gap-1.5">
               <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
@@ -810,12 +811,14 @@
         <div class="project-card group" data-category="commercial" onclick="openProjectModal('shareef-work')">
           <div class="project-thumb relative overflow-hidden bg-black aspect-[16/10]">
             <video 
-              src="assets/projects/dalla-luqma.mp4" 
+              src="assets/projects/dalla-luqma.mp4?v=2#t=0.001" 
               class="w-full h-full object-cover block"
               autoplay 
               loop 
               muted 
               playsinline
+              webkit-playsinline
+              preload="auto"
             ></video>
             <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider z-10">
               BRAND CAMPAIGN &amp; ADS
@@ -849,13 +852,14 @@
         <div class="project-card group" data-category="ai-video" onclick="openProjectModal('cartoons')">
           <div class="project-thumb relative overflow-hidden bg-black aspect-[16/10]">
             <video 
-              src="assets/projects/cartoon.mp4" 
-              poster="assets/projects/cartoons.svg" 
+              src="assets/projects/cartoon.mp4#t=0.001" 
               class="w-full h-full object-cover block"
               autoplay 
               loop 
               muted 
               playsinline
+              webkit-playsinline
+              preload="auto"
             ></video>
             <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider flex items-center gap-1.5">
               <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
@@ -894,13 +898,14 @@
         <div class="project-card group" data-category="commercial" onclick="openProjectModal('perfume')">
           <div class="project-thumb relative overflow-hidden bg-black aspect-[16/10]">
             <video 
-              src="assets/projects/perfume.mp4" 
-              poster="assets/projects/perfume.svg" 
+              src="assets/projects/perfume.mp4#t=0.001" 
               class="w-full h-full object-cover block"
               autoplay 
               loop 
               muted 
               playsinline
+              webkit-playsinline
+              preload="auto"
             ></video>
             <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider z-10">
               LUXURY PRODUCT AD
@@ -934,12 +939,14 @@
         <div class="project-card group" data-category="ai-video" onclick="openProjectModal('project-5')">
           <div class="project-thumb relative overflow-hidden bg-black aspect-[16/10]">
             <video 
-              src="assets/projects/maison-silly.mp4" 
+              src="assets/projects/maison-silly.mp4#t=0.001" 
               class="w-full h-full object-cover block"
               autoplay 
               loop 
               muted 
               playsinline
+              webkit-playsinline
+              preload="auto"
             ></video>
             <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider flex items-center gap-1.5 z-10">
               <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -974,12 +981,14 @@
         <div class="project-card group" data-category="commercial" onclick="openProjectModal('project-6')">
           <div class="project-thumb relative overflow-hidden bg-black aspect-[16/10]">
             <video 
-              src="assets/projects/khans-kitchen.mp4" 
+              src="assets/projects/khans-kitchen.mp4#t=0.001" 
               class="w-full h-full object-cover block"
               autoplay 
               loop 
               muted 
               playsinline
+              webkit-playsinline
+              preload="auto"
             ></video>
             <div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded-full text-white text-xs font-bold tracking-wider z-10">
               COMMERCIAL &amp; REELS
@@ -1374,7 +1383,7 @@
       <div class="p-6 md:p-8 space-y-6">
         <div class="w-full rounded-2xl overflow-hidden border border-[#445133]/20 max-h-[460px] bg-black flex items-center justify-center">
           <img src="" id="modal-image" class="w-full h-full object-cover" alt="Project Preview">
-          <video src="" id="modal-video" controls playsinline class="w-full max-h-[460px] object-contain hidden"></video>
+          <video src="" id="modal-video" controls playsinline webkit-playsinline preload="auto" class="w-full max-h-[460px] object-contain hidden"></video>
         </div>
 
         <!-- Direct Video / Reel Link Underneath Player -->

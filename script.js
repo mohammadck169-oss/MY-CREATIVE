@@ -315,7 +315,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'DALLA & LUQMA — Commercial Brand Campaign',
       category: 'BRAND CAMPAIGN & ADS',
       image: 'assets/projects/shareef-work.svg',
-      video: 'assets/projects/dalla-luqma.mp4',
+      video: 'assets/projects/dalla-luqma.mp4?v=2',
       tools: 'CapCut, Lightroom, Meta Ads Manager, Canva',
       role: 'Commercial Editor, Meta Ads Strategist',
       impact: '5.8x ROAS • +340% Reach',
@@ -556,4 +556,46 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   initHeadingAnimations();
+
+  // =========================================================================
+  // MOBILE AUTOPLAY & INLINE VIDEO RELIABILITY
+  // =========================================================================
+  function initMobileVideos() {
+    const inlineVideos = document.querySelectorAll('video[autoplay]');
+    const playVideo = (v) => {
+      v.muted = true;
+      v.defaultMuted = true;
+      v.playsInline = true;
+      v.setAttribute('muted', '');
+      v.setAttribute('playsinline', '');
+      v.setAttribute('webkit-playsinline', '');
+      if (v.paused) {
+        const p = v.play();
+        if (p && typeof p.catch === 'function') p.catch(() => {});
+      }
+    };
+
+    inlineVideos.forEach(playVideo);
+
+    if ('IntersectionObserver' in window) {
+      const videoObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            playVideo(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      inlineVideos.forEach(v => videoObserver.observe(v));
+    }
+
+    const unlockOnTouch = () => {
+      inlineVideos.forEach(playVideo);
+      window.removeEventListener('touchstart', unlockOnTouch);
+      window.removeEventListener('click', unlockOnTouch);
+    };
+    window.addEventListener('touchstart', unlockOnTouch, { passive: true, once: true });
+    window.addEventListener('click', unlockOnTouch, { passive: true, once: true });
+  }
+
+  initMobileVideos();
 });
